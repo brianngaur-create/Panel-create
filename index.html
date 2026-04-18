@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel & Server By YANN STORE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Create Panel & Server</h2>
+            <p>By YANN </p>
+        </div>
+        <form id="panelForm">
+            <div class="form-group">
+                <label>Username:</label>
+                <div class="input-with-button">
+                    <input type="text" id="username" placeholder="Masukkan username" required>
+                    <button type="button" id="btnRandom" class="icon-btn"><i class="fa-solid fa-dice"></i></button>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Pilih Jenis Panel:</label>
+                <select id="jenisPanel">
+                    <option value="user">User Panel</option>
+                    <option value="admin">Admin Panel</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Pilih RAM:</label>
+                <select id="ram">
+                    <option value="1024">1 GB</option>
+                    <option value="2048">2 GB</option>
+                    <option value="3072">3 GB</option>
+                    <option value="4096">4 GB</option>
+                    <option value="5120">5 GB</option>
+                    <option value="6144">6 GB</option>
+                    <option value="7168">7 GB</option>
+                    <option value="8192">8 GB</option>
+                    <option value="9216">9 GB</option>
+                    <option value="0">Unlimited</option>
+                </select>
+            </div>
+            <button type="submit" id="btnSubmit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h3 id="modalTitle">Status</h3>
+            <p id="modalMsg"></p>
+            <div id="resultBox" class="hidden">
+                <div class="res-item">
+                    <span>User: <strong id="resUser"></strong></span>
+                    <button onclick="copy('resUser')"><i class="fa-solid fa-copy"></i> Salin</button>
+                </div>
+                <div class="res-item">
+                    <span>Pass: <strong id="resPass"></strong></span>
+                    <button onclick="copy('resPass')"><i class="fa-solid fa-copy"></i> Salin</button>
+                </div>
+            </div>
+            <button class="close-btn" id="btnClose">Tutup</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
